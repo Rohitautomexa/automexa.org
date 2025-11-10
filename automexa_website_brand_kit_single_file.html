@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Automexa — AI Website & Chatbot Agency</title>
+  <meta name="description" content="Automexa — AI Website & Chatbot Automation Agency. We build modern websites + AI chatbots that convert visitors into paying clients. Remote — Serving Clients Worldwide." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#6ee7b7;--muted:#94a3b8;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;line-height:1.45;margin:0;background:linear-gradient(180deg,#071025 0%, #071726 100%);color:#e6eef6}
+    .wrap{max-width:1100px;margin:36px auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:linear-gradient(135deg,#0ea5a6,#7c3aed);box-shadow:0 6px 20px rgba(124,58,237,0.18)}
+    .logo svg{width:34px;height:34px}
+    h1{font-size:28px;margin:0}
+    .tag{color:var(--muted);font-size:13px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;margin-top:32px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:12px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    .cta{display:inline-block;background:linear-gradient(90deg,#7c3aed,#06b6d4);padding:12px 18px;border-radius:10px;color:#fff;text-decoration:none;font-weight:600}
+    .list{margin:18px 0;padding:0;list-style:none}
+    .list li{margin:8px 0;color:var(--muted)}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+    .service{padding:18px;border-radius:10px;background:var(--glass)}
+    .pricing{display:flex;gap:16px;margin-top:20px}
+    .price{flex:1;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));}
+    footer{margin-top:36px;padding:18px;text-align:center;color:var(--muted)}
+    .resources{margin-top:20px}
+    pre{background:#021124;padding:12px;border-radius:8px;overflow:auto;color:#d8f2e8}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.services{grid-template-columns:1fr 1fr}.pricing{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <!-- Logo concept 1: Monogram + circuit -->
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="64" height="64" rx="12" fill="url(#g)"/>
+            <g transform="translate(10,10)">
+              <circle cx="22" cy="8" r="3" fill="#fff" opacity="0.95"/>
+              <rect x="6" y="18" width="28" height="6" rx="3" fill="#fff" opacity="0.9"/>
+            </g>
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#0ea5a6"/>
+                <stop offset="1" stop-color="#7c3aed"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <h1>Automexa</h1>
+          <div class="tag">AI Website & Chatbot Agency — Remote · Serving Clients Worldwide</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h2 style="margin-top:0">Build a modern website + AI chatbot that converts — fast.</h2>
+        <p class="tag">We design websites with built-in AI chatbots that capture leads, qualify customers, and automate follow-ups — so your sales keeps working 24/7.</p>
+
+        <ul class="list">
+          <li>✅ Turn visitors into leads with a conversational bot</li>
+          <li>✅ Automate follow-up via WhatsApp / Email / CRM</li>
+          <li>✅ Deploy in 3–7 days — no coding required</li>
+        </ul>
+
+        <a class="cta" href="#contact">Book a Free Consultation</a>
+
+        <div style="margin-top:16px;color:var(--muted);font-size:13px">Founder: Rohit Kumar Bairwa · Email: <a href="mailto:Rohit@automexa.org">Rohit@automexa.org</a></div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Quick Starter Offer</h3>
+        <p class="tag">Website + Chatbot — Launch package</p>
+        <div style="margin-top:12px;font-weight:700;font-size:18px">₹24,999 / $399</div>
+        <ul class="list">
+          <li>One-page lead-focused website</li>
+          <li>AI chatbot (FAQ, lead capture, scheduler)</li>
+          <li>Basic CRM/Google Sheets integration</li>
+          <li>3 revisions + 7 days support</li>
+        </ul>
+        <a class="cta" href="#contact" style="display:inline-block;margin-top:8px">Get Starter</a>
+      </aside>
+    </section>
+
+    <section id="services">
+      <h2 style="margin-top:28px">Our Services</h2>
+      <div class="services">
+        <div class="service card">
+          <h4>AI Website</h4>
+          <p class="tag">Responsive, fast, conversion-focused website built for lead capture.</p>
+          <ul class="list"><li>SEO basics</li><li>Forms & scheduling</li><li>Analytics</li></ul>
+        </div>
+        <div class="service card">
+          <h4>AI Chatbot Assistant</h4>
+          <p class="tag">Chatbot that answers FAQs, qualifies leads, and schedules calls.</p>
+          <ul class="list"><li>Chat flows & prompts</li><li>WhatsApp/Email integration</li></ul>
+        </div>
+        <div class="service card">
+          <h4>Lead Automation</h4>
+          <p class="tag">Automated follow-up & CRM sync — reduce no-shows and lost leads.</p>
+          <ul class="list"><li>Zapier / Make / n8n connectors</li><li>Google Sheets / Airtable</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 style="margin-top:28px">Pricing Plans</h2>
+      <div class="pricing">
+        <div class="price card">
+          <h3>Starter Website</h3>
+          <div class="tag">₹9,999 / $149</div>
+          <ul class="list"><li>Single-page website</li><li>Contact form</li><li>1 revision</li></ul>
+        </div>
+        <div class="price card">
+          <h3>Website + Chatbot</h3>
+          <div class="tag">₹24,999 / $399</div>
+          <ul class="list"><li>Lead chatbot</li><li>Basic automation</li><li>2 revisions</li></ul>
+        </div>
+        <div class="price card">
+          <h3>Complete Automation</h3>
+          <div class="tag">₹49,999 / $749</div>
+          <ul class="list"><li>Chat + CRM integration</li><li>Advanced workflows</li><li>30 days support</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 style="margin-top:28px">About Automexa</h2>
+      <div class="card">
+        <p class="tag">Automexa builds AI websites & smart chatbots for businesses that want predictable lead flow without hiring more staff. Founder <strong>Rohit Kumar Bairwa</strong> leads design & automation. Remote — Serving Clients Worldwide.</p>
+        <h4 style="margin-top:12px">Why Automexa?</h4>
+        <ul class="list"><li>Fast delivery (3–7 days)</li><li>No-code integrations</li><li>Results-focused: leads & conversions</li></ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 style="margin-top:28px">Contact & Book</h2>
+      <div class="card">
+        <form action="mailto:Rohit@automexa.org" method="post" enctype="text/plain">
+          <label style="display:block;margin-bottom:8px">Name</label>
+          <input name="Name" required style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;margin-bottom:12px" />
+          <label style="display:block;margin-bottom:8px">Business / Website</label>
+          <input name="Business" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;margin-bottom:12px" />
+          <label style="display:block;margin-bottom:8px">Message</label>
+          <textarea name="Message" rows="4" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;margin-bottom:12px"></textarea>
+          <button type="submit" class="cta">Send Message</button>
+        </form>
+
+        <div class="resources" style="margin-top:16px">
+          <h4>Resources (Demo plan, Pitch, Emails)</h4>
+          <details>
+            <summary style="cursor:pointer">Cold email templates & pitch</summary>
+            <pre>
+Subject: Quick demo — AI website + chatbot to capture more leads
+
+Hi {{Name}},
+
+We build AI-powered websites + chatbots that turn visitors into paying customers. I can show you a quick 5-minute demo tailored to your business.
+
+Would you be available for a 10-minute call this week?
+
+Regards,
+Rohit
+Founder @ Automexa
+Rohit@automexa.org
+            </pre>
+            <pre>
+Sales pitch (30s):
+"We build websites with an embedded AI assistant that captures & qualifies leads automatically — cutting response time to under 1 minute and increasing conversions. We deploy in 3–7 days and handle integrations to your CRM or Google Sheets."
+            </pre>
+          </details>
+
+          <details>
+            <summary style="cursor:pointer">Demo automation plan (quick)</summary>
+            <pre>
+Demo: Lead capture + auto follow-up
+1) Website form / chatbot collects name, phone, email, intent
+2) Zapier sends lead to Google Sheets + WhatsApp via API
+3) Chatbot sends automated follow-up message
+4) If lead qualifies, scheduler link sent to book call
+Tools: ChatGPT/OpenAI, Zapier/Make, Google Sheets, Calendly/Calendso
+            </pre>
+          </details>
+
+          <details>
+            <summary style="cursor:pointer">Deployment instructions (GitHub Pages)</summary>
+            <pre>
+1) Create a GitHub repo named: automexa.org
+2) Add this file as index.html at repo root
+3) Commit & push to main branch
+4) In repo Settings -> Pages -> Choose branch 'main' and folder '/ (root)'
+5) After a minute, site will be available at https://<your-github-username>.github.io/automexa.org
+            </pre>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2025 Automexa · Remote — Serving Clients Worldwide · Rohit@automexa.org</div>
+    </footer>
+  </div>
+</body>
+</html>
